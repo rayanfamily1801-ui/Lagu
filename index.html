@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Lagu Laura Palmer</title>
+</head>
+<body style="text-align:center; margin-top:50px;">
+
+  <h2>Laura Palmer's Theme</h2>
+
+  <audio id="lagu">
+    <source src="Laura Theme.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <br><br>
+
+  <button onclick="playLagu()">▶️ Next</button>
+
+  <script>
+    function playLagu() {
+      document.getElementById("lagu").play();
+    }
+  </script>
+
+</body>
+</html>
